@@ -1,4 +1,14 @@
-## StyleGAN2-ADA &mdash; Official PyTorch implementation
+# portraitgen_styleganv2
+
+Portrait generation fine-tuning project based on the official
+StyleGAN2-ADA PyTorch implementation.
+
+This repository keeps source code, project scripts, and lightweight
+placeholders in Git. Large local assets such as datasets, generated logs,
+training snapshots, and image outputs are intentionally ignored by
+`.gitignore` and should remain on disk outside version control.
+
+## Upstream: StyleGAN2-ADA &mdash; Official PyTorch implementation
 
 ![Teaser image](./docs/stylegan2-ada-teaser-1024x252.png)
 

@@ -1,2 +1,44 @@
+# Python/runtime cache
 __pycache__/
+*.py[cod]
 .cache/
+.pytest_cache/
+
+# Local environments and editor files
+.env
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local experiment inputs and outputs
+datasets/*
+!datasets/.gitkeep
+logs/*
+!logs/.gitkeep
+training-runs/*
+!training-runs/.gitkeep
+refine_stylegan2/
+out/
+outputs/
+results/
+
+# Large model/data artifacts
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.zip
+*.tar
+*.tar.gz
+
+# Local backup files
+*.bak
